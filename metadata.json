@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Simetri Ofis Personel Takip",
+  "description": "Profesyonel İK, Bordro ve Personel Takip Sistemi. Simetri Ofis standartlarında ölçeklenebilir ve güvenli yönetim.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
